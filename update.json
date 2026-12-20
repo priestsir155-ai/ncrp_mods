@@ -1,5 +1,5 @@
 {
-  "update": false,
-  "version": "1.0.0",
-  "update_url": ""
+  "update": true,
+  "version": "1.0.1",
+  "update_url": "https://github.com/priestsir155-ai/ncrp_mods/releases/download/v1.0.1/ncrp_mod_v1.zip"
 }
